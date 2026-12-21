@@ -1,0 +1,6 @@
+/target/
+/dist/
+/hello/
+.DS_Store
+*.dmg
+__pycache__/

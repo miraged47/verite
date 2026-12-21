@@ -1,0 +1,9 @@
+[package]
+name = "verite-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+verite-core = { path = "../core" }
+anyhow = "1"
+serde_json = "1"

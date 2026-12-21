@@ -1,0 +1,19 @@
+Verite — third-party components
+
+Shipped inside the app
+- Analysis model: MediaPipe "Selfie Multiclass" (Google, Apache License 2.0), converted to ONNX.
+- uv (Astral, Apache License 2.0 / MIT): sets up the Python environment for the texture model.
+- Inter typeface (The Inter Project Authors, SIL Open Font License 1.1).
+- Lucide icons (Lucide Contributors, ISC License; portions derived from Feather, MIT License).
+- Rust libraries: egui/eframe, wgpu, image, rayon, tract, serde, rfd, anyhow (MIT and/or Apache 2.0).
+
+Downloaded during setup (into the app's data folder)
+- Python 3.12 (python-build-standalone; PSF License).
+- mlx-gen 0.40.1 (MIT) and its dependencies: MLX (Apple, MIT), PyTorch (BSD), Transformers (Apache 2.0),
+  OpenCV (Apache 2.0), Pillow (MIT-CMU), NumPy (BSD) and others. Full list and versions:
+  ~/Library/Application Support/Verite/requirements.txt
+- Z-Image Turbo weights (Tongyi-MAI / Alibaba, Apache License 2.0), quantized for MLX:
+  AbstractFramework/z-image-turbo-8bit or -4bit (Hugging Face).
+
+Each component's full license text ships with its own distribution. The Inter and Lucide license texts
+are included next to this file.

@@ -1,0 +1,15 @@
+[package]
+name = "verite-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "tiff", "bmp"] }
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tract-onnx = "0.23"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"
